@@ -1,16 +1,43 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Contact North Star Bakery about questions and pre-orders."><title>North Star Bakery | Contact & Pre-orders</title><link rel="stylesheet" href="styles.css"></head>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Contact North Star Bakery about questions and pre-orders.">
+<title>North Star Bakery | Contact</title>
+<link rel="stylesheet" href="styles.css">
+</head>
 <body>
-<header class="site-header"><a class="brand" href="index.html"><img src="assets/bakery-logo.png" alt="North Star Bakery logo"><span>North Star Bakery</span></a><nav aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li><li><a href="products.html">Products</a></li><li><a href="about.html">About</a></li><li><a aria-current="page" href="contact.html">Contact & Pre-orders</a></li></ul></nav></header>
-<main><section class="page-intro"><p class="eyebrow">We'd love to hear from you</p><h1>Contact & Pre-orders</h1><p>Use this form to ask a question or tell us what you would like to order. This sample form needs to be connected to a form service to send submissions.</p></section>
-<section class="section contact-layout"><form action="#" method="post">
-<fieldset><legend>Your information</legend><label for="name">Name</label><input id="name" name="name" autocomplete="name" required>
-<label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></fieldset>
-<fieldset><legend>Your request</legend><label for="pickup">Preferred pickup date</label><input id="pickup" name="pickup" type="date" required>
-<label for="type">Request type</label><select id="type" name="type" required><option value="">Choose one</option><option value="preorder">Pre-order</option><option value="question">General question</option></select>
-<label for="details">Item details</label><textarea id="details" name="details" rows="4" placeholder="Tell us what you are interested in." required></textarea>
-<label for="allergies">Allergy notes (if applicable)</label><textarea id="allergies" name="allergies" rows="3" placeholder="List any ingredient or allergy concerns."></textarea></fieldset>
-<button class="button" type="submit">Send request</button><p class="form-note">Please wait for the bakery to confirm availability and pricing. Do not use this sample form for urgent requests.</p></form>
-<aside class="contact-card"><h2>Visit us</h2><p><strong>Hours</strong><br>Monday–Saturday: 7 a.m.–5 p.m.<br>Sunday: 8 a.m.–2 p.m.</p><p><strong>Location</strong><br>Neighborhood bakery location. Add the verified street address before publishing.</p><p><strong>Planning ahead?</strong><br>Send your preferred date and item details so the team can follow up.</p></aside></section></main>
-<footer><p>&copy; 2026 North Star Bakery · Baked with care for our community.</p><p><a href="index.html">Back to home</a></p></footer></body></html>
+<a class="skip" href="#main-content">Skip to content</a>
+<header class="masthead"><div class="wrap masthead-inner">
+<a class="brand" href="index.html" aria-label="North Star Bakery home"><svg viewBox="20 12 78 87" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M34 89Q72 64 83 25M47 76Q28 63 32 51M55 67Q39 48 45 37M65 56Q55 39 61 28M75 42Q74 26 82 19M47 76Q65 80 78 69M56 66Q73 67 86 55M65 55Q81 55 91 42"/></svg><span>NORTH STAR<small><b aria-hidden="true"></b> BAKERY <b aria-hidden="true"></b></small></span></a>
+<nav aria-label="Main navigation"><a href="index.html">Home</a><a href="products.html">Products</a><a href="about.html">About</a><a href="contact.html" aria-current="page">Contact</a></nav>
+</div></header>
+<main id="main-content">
+<section class="banner"><div class="wrap"><div class="banner-copy"><h1>Contact Us</h1><p>We’d love to hear from you. Ask a question, plan a pickup, or tell us about a special order.</p></div></div></section>
+<div class="wrap sections contact-layout">
+<aside class="visit"><h2>Visit Us</h2><p>North Star Bakery is a neighborhood bakery. A street address has not been listed.</p><h3>Hours</h3><p>Monday–Saturday: 7 a.m.–5 p.m.<br>Sunday: 8 a.m.–2 p.m.</p><h3>Planning ahead?</h3><p>Tell us your preferred date and include any allergy notes or special requests in the form.</p></aside>
+<form id="request-form" action="#" method="post" aria-describedby="form-note">
+<h2>Send Us a Message</h2><p id="form-note" class="quiet">This is a demo form. It does not send requests.</p>
+<fieldset><legend>Your information</legend>
+<label for="name">Name *</label><input id="name" name="name" autocomplete="name" placeholder="Enter your name" required>
+<label for="email">Email *</label><input id="email" name="email" type="email" autocomplete="email" placeholder="name@example.com" required></fieldset>
+<fieldset><legend>Your request</legend>
+<label for="type">Request type *</label><select id="type" name="type" required><option value="">Select an option</option><option value="preorder">Pre-order</option><option value="question">General question</option></select>
+<label for="details">Item details *</label><textarea id="details" name="details" rows="3" placeholder="Tell us what you’re interested in." required></textarea>
+<label for="allergies">Allergy notes</label><textarea id="allergies" name="allergies" rows="3" placeholder="List any ingredient or allergy concerns."></textarea>
+<label for="pickup">Preferred pickup date *</label><input id="pickup" name="pickup" type="date" required></fieldset>
+<button class="button button-peach" type="submit">Submit Request</button><p class="quiet" id="form-status" role="status"></p>
+</form></div>
+<section class="thanks"><div class="wrap"><p>Thank you for supporting<br>our small business!</p><span aria-hidden="true">♡</span></div></section>
+<script>
+document.getElementById('request-form').addEventListener('submit', function (event) {
+  event.preventDefault();
+  document.getElementById('form-status').textContent = 'This is a demo. Your request was not sent.';
+});
+</script>
+
+</main>
+<footer class="footer"><div class="wrap footer-inner"><p>© 2026 North Star Bakery</p><a href="contact.html">Contact the bakery</a></div></footer>
+</body>
+</html>
