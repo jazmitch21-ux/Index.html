@@ -1,0 +1,10 @@
+[hidden]{display:none!important}
+.favorites-panel{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--peach);padding:1rem 1.25rem;border-radius:.7rem}
+.favorites-panel h2{margin:0 0 .35rem}
+.favorites-panel p{margin:.3rem 0}
+.favorites-panel ul{margin:.65rem 0 0;padding-inline-start:1.3rem}
+.favorites-panel a{color:#573928;text-underline-offset:.16em}
+.favorite-toggle{margin:.65rem .95rem .35rem;background:transparent;color:#573928;border-color:#6b4f3b}
+.favorite-toggle[aria-pressed=true]{background:#f6d8c7;color:#39281e}
+.field-error{margin:.3rem 0 .7rem;color:#8d231b;font-size:.88rem;font-weight:700}
+#request-form [aria-invalid=true]{border-color:#a3342b;box-shadow:0 0 0 1px #a3342b}

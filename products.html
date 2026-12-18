@@ -6,6 +6,8 @@
 <meta name="description" content="Explore breads, pastries, cakes, and dog products at North Star Bakery.">
 <title>North Star Bakery | Products</title>
 <link rel="stylesheet" href="styles.css?v=20261216">
+<link rel="stylesheet" href="touchstone4.css?v=1">
+<script src="touchstone4.js?v=1" defer></script>
 </head>
 <body>
 <a class="skip" href="#main-content">Skip to content</a>
@@ -15,19 +17,27 @@
 </div></header>
 <main id="main-content">
 <section class="banner"><div class="wrap"><div class="banner-copy"><h1>Our Products</h1><p>Fresh breads, pastries, and cakes, plus treats and accessories for your furry friends.</p></div></div></section>
+<section id="favorites" class="wrap sections" aria-labelledby="favorites-title" hidden>
+<div class="favorites-panel">
+<h2 id="favorites-title">Your Favorites</h2>
+<p>Save items you want to find again when you plan a pickup.</p>
+<p id="favorites-status" role="status" aria-atomic="true"></p>
+<ul id="favorites-list" hidden></ul>
+<p id="favorites-storage-note" class="quiet" hidden>Browser storage isn’t available. Favorites will only last until you leave this page.</p>
+</div></section>
 <div class="wrap sections"><section class="product-grid" aria-label="Bakery products">
-<article><img src="assets/bakery-bread.jpg" alt="Flour-dusted artisan bread" width="155" height="69"><h2>Fresh Breads</h2><p>Everyday loaves and hearty breads for meals, toast, and sharing.</p><p class="price">Typical range: $4–$10</p></article>
-<article><img src="assets/bakery-feature-small.jpg" alt="Golden, flaky pastries" width="156" height="69"><h2>Pastries</h2><p>Sweet, flaky treats for coffee breaks and gatherings.</p><p class="price">Typical range: $2–$6</p></article>
-<article id="signature-loaf"><img src="assets/bakery-signature-loaf.jpg" alt="North Star Bakery’s round Signature Loaf" width="142" height="129"><h2>Signature Loaf</h2><p>A house favorite with a crisp, golden crust and a tender center.</p><p class="price">Typical range: $6–$12</p></article>
-<article><div class="occasion" aria-hidden="true"><span>✦</span><i>Made for your moments</i></div><h2>Cakes &amp; Celebration Orders</h2><p>Ask us about baked goods for birthdays, family events, and workplace celebrations.</p><p class="price">Typical range: $20–$60+</p></article>
+<article data-product-id="fresh-breads"><img src="assets/bakery-bread.jpg" alt="Flour-dusted artisan bread" width="155" height="69"><h2>Fresh Breads</h2><p>Everyday loaves and hearty breads for meals, toast, and sharing.</p><p class="price">Typical range: $4–$10</p></article>
+<article data-product-id="pastries"><img src="assets/bakery-feature-small.jpg" alt="Golden, flaky pastries" width="156" height="69"><h2>Pastries</h2><p>Sweet, flaky treats for coffee breaks and gatherings.</p><p class="price">Typical range: $2–$6</p></article>
+<article id="signature-loaf" data-product-id="signature-loaf"><img src="assets/bakery-signature-loaf.jpg" alt="North Star Bakery’s round Signature Loaf" width="142" height="129"><h2>Signature Loaf</h2><p>A house favorite with a crisp, golden crust and a tender center.</p><p class="price">Typical range: $6–$12</p></article>
+<article data-product-id="celebration-orders"><div class="occasion" aria-hidden="true"><span>✦</span><i>Made for your moments</i></div><h2>Cakes &amp; Celebration Orders</h2><p>Ask us about baked goods for birthdays, family events, and workplace celebrations.</p><p class="price">Typical range: $20–$60+</p></article>
 </section></div>
 <section id="dog-products" class="wrap sections" aria-labelledby="dog-products-title">
 <h2 id="dog-products-title">Dog Products</h2>
 <div class="product-grid">
-<article><img src="assets/dog-treats.jpg" alt="Bone-shaped dog biscuits" width="136" height="59" loading="lazy"><h2>Dog Treats</h2><p>Bone-shaped biscuits and bite-sized treats for your pup.</p></article>
-<article><img src="assets/dog-packaged-goods.jpg" alt="Bags and jars of dog treats" width="134" height="59" loading="lazy"><h2>Packaged Goods</h2><p>Packaged pet treats for taking home or giving as a gift.</p></article>
-<article><img src="assets/dog-leashes-collars.jpg" alt="Colorful leashes and collars with metal clips" width="136" height="57" loading="lazy"><h2>Leashes &amp; Collars</h2><p>Colorful leash and collar options for everyday walks.</p></article>
-<article><img src="assets/dog-toys.jpg" alt="Rope toys and a green ball" width="134" height="57" loading="lazy"><h2>Dog Toys</h2><p>Rope toys and balls for playtime with your pup.</p></article>
+<article data-product-id="dog-treats"><img src="assets/dog-treats.jpg" alt="Bone-shaped dog biscuits" width="136" height="59" loading="lazy"><h2>Dog Treats</h2><p>Bone-shaped biscuits and bite-sized treats for your pup.</p></article>
+<article data-product-id="packaged-pet-goods"><img src="assets/dog-packaged-goods.jpg" alt="Bags and jars of dog treats" width="134" height="59" loading="lazy"><h2>Packaged Goods</h2><p>Packaged pet treats for taking home or giving as a gift.</p></article>
+<article data-product-id="leashes-collars"><img src="assets/dog-leashes-collars.jpg" alt="Colorful leashes and collars with metal clips" width="136" height="57" loading="lazy"><h2>Leashes &amp; Collars</h2><p>Colorful leash and collar options for everyday walks.</p></article>
+<article data-product-id="dog-toys"><img src="assets/dog-toys.jpg" alt="Rope toys and a green ball" width="134" height="57" loading="lazy"><h2>Dog Toys</h2><p>Rope toys and balls for playtime with your pup.</p></article>
 </div>
 </section>
 <section class="dark-band"><div class="wrap"><h2>Planning a special order?</h2><p>Share your preferred pickup date, item details, and any allergy notes. Prices and availability vary.</p><a class="button button-peach" href="contact.html">Contact the Bakery</a></div></section>

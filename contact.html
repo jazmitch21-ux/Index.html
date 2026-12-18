@@ -6,6 +6,8 @@
 <meta name="description" content="Contact North Star Bakery about questions and pre-orders.">
 <title>North Star Bakery | Contact</title>
 <link rel="stylesheet" href="styles.css?v=20261216">
+<link rel="stylesheet" href="touchstone4.css?v=1">
+<script src="touchstone4.js?v=1" defer></script>
 </head>
 <body>
 <a class="skip" href="#main-content">Skip to content</a>
@@ -21,21 +23,22 @@
 <h2>Send Us a Message</h2><p id="form-note" class="quiet">This is a demo form. It does not send requests.</p>
 <fieldset><legend>Your information</legend>
 <label for="name">Name *</label><input id="name" name="name" autocomplete="name" placeholder="Enter your name" required>
-<label for="email">Email *</label><input id="email" name="email" type="email" autocomplete="email" placeholder="name@example.com" required></fieldset>
+<p id="name-error" class="field-error" hidden></p>
+<label for="email">Email *</label><input id="email" name="email" type="email" autocomplete="email" placeholder="name@example.com" required>
+<p id="email-error" class="field-error" hidden></p></fieldset>
 <fieldset><legend>Your request</legend>
 <label for="type">Request type *</label><select id="type" name="type" required><option value="">Select an option</option><option value="preorder">Pre-order</option><option value="question">General question</option></select>
+<p id="type-error" class="field-error" hidden></p>
 <label for="details">Item details *</label><textarea id="details" name="details" rows="3" placeholder="Tell us what you’re interested in." required></textarea>
+<p id="details-error" class="field-error" hidden></p>
 <label for="allergies">Allergy notes</label><textarea id="allergies" name="allergies" rows="3" placeholder="List any ingredient or allergy concerns."></textarea>
-<label for="pickup">Preferred pickup date *</label><input id="pickup" name="pickup" type="date" required></fieldset>
-<button class="button button-peach" type="submit">Submit Request</button><p class="quiet" id="form-status" role="status"></p>
+<label for="pickup">Preferred pickup date *</label><input id="pickup" name="pickup" type="date" required>
+<p id="pickup-error" class="field-error" hidden></p></fieldset>
+<button class="button button-peach" type="submit" disabled>Submit Request</button><p class="quiet" id="form-status" role="status"></p>
+<noscript><p>Enable JavaScript to try this demo form. No requests are sent.</p></noscript>
 </form></div>
 <section class="thanks"><div class="wrap"><p>Thank you for supporting<br>our small business!</p><span aria-hidden="true">♡</span></div></section>
-<script>
-document.getElementById('request-form').addEventListener('submit', function (event) {
-  event.preventDefault();
-  document.getElementById('form-status').textContent = 'This is a demo. Your request was not sent.';
-});
-</script>
+
 
 </main>
 <footer class="footer"><div class="wrap footer-inner"><p>© 2026 North Star Bakery</p><a href="contact.html">Contact the bakery</a></div></footer>
